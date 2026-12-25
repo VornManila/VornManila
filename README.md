@@ -16,7 +16,7 @@ I am interested in learning how technology and AI can help people in their daily
 - Chat Assistants: To explain difficult topics and generate ideas.
 - Scholar Tools: To find real academic research papers.
 ## Contact
-Email: vornmanila@gmail.com
+Email: vornmanil32@gmail.com
   
 
 <!--
